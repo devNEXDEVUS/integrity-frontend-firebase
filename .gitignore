@@ -1,0 +1,19 @@
+node_modules/
+dist/
+coverage/
+*.log
+
+# Environment (Firebase config per environment)
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local AI tooling
+.claude/settings.local.json
